@@ -15,7 +15,7 @@
 <a href="mailto:tanmaychauhan2005@gmail.com">
   <img src="assets/email-badge.svg" width="165" height="30" alt="Email"/>
 </a>
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://tanmaychauhan.vercel.app/">
   <img src="assets/portfolio-badge.svg" width="165" height="30" alt="Portfolio"/>
 </a>
 
